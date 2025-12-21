@@ -32,6 +32,10 @@ $ confluence local convert_html ${HTML_FILE} ${XML_FILE}
 
 5. "Source Editor"に変換した`${XML_FILE}`の中身を入力して、"Apply"ボタンを押す。
 
+以下のコマンドでもページを更新できます。
+```
+$ confluence page update --content_id ${CONTENT_ID} --xml_file ${XML_FILE}
+```
 
 # 備考
 * Confluenceに移行したページでは、内部リンクは無効になります。
